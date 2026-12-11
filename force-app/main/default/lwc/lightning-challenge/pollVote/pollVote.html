@@ -1,0 +1,12 @@
+<template>
+    <div class="options">
+        <template for:each={rows} for:item="row">
+            <div class="option" key={row.key}>
+                <button class="vote" data-name={row.name} onclick={handleVote}>{row.label}</button>
+                <span class="count" data-name={row.name}>{row.count}</span>
+            </div>
+        </template>
+    </div>
+    <p class="total">{totalLabel}</p>
+    <p class="leader">{leaderLabel}</p>
+</template>
