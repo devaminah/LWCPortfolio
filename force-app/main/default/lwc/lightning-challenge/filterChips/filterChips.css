@@ -1,0 +1,39 @@
+.chips {
+    display: flex;
+    gap: 0.4rem;
+    margin-bottom: 0.6rem;
+}
+
+.chip {
+    padding: 0.25rem 0.75rem;
+    border: 1px solid #c7c7c7;
+    border-radius: 999px;
+    background: transparent;
+    cursor: pointer;
+}
+
+.chip.active {
+    border-color: #1a73e8;
+    background: #1a73e8;
+    color: #ffffff;
+}
+
+.clear {
+    padding: 0.25rem 0.75rem;
+    cursor: pointer;
+}
+
+.items {
+    list-style: none;
+    margin: 0.8rem 0 0.4rem;
+    padding: 0;
+}
+
+.item {
+    padding: 0.25rem 0;
+}
+
+.count {
+    margin: 0;
+    opacity: 0.7;
+}

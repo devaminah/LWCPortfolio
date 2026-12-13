@@ -1,0 +1,16 @@
+<template>
+    <div class="chips">
+        <template for:each={chips} for:item="chip">
+            <button class={chip.cssClass} key={chip.key} data-tag={chip.tag} onclick={handleChip}>
+                {chip.tag}
+            </button>
+        </template>
+    </div>
+    <button class="clear" onclick={handleClear}>Clear filters</button>
+    <ul class="items">
+        <template for:each={visibleItems} for:item="item">
+            <li class="item" key={item.id} data-id={item.id}>{item.name}</li>
+        </template>
+    </ul>
+    <p class="count">{countLabel}</p>
+</template>
